@@ -86,7 +86,8 @@ Business Need
 
 ### 🤖 AI Contributions
 - Architecture Recommendations
-- UML Diagram Generation
+- UML Diagram Generation (Unified Modeling Language) diagrams from requirements, user stories, code, or descriptions.
+  UML diagrams help visualize how a software system is designed and how its components interact.
 - Design Pattern Suggestions
 - Effort Estimation
 
